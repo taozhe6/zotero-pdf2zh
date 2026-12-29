@@ -47,7 +47,7 @@ jobs:
       # ----------------------------------------------------
 
       - name: Notify release
-        uses: apexskier/github-release-commenter@v1
+        uses: apexskier/github-release-commenter@e7813a9625eabd79a875b4bc4046cfcae377ab34 # v1
         continue-on-error: true
         with:
           # 这个 action 也需要 GITHUB_TOKEN，但我们已经在 job 级别设置了 env
